@@ -1,0 +1,6 @@
+{
+  "name": "Aarshdeep Dental Clinic",
+  "description": "Professional dental care and oral healthcare at Aarshdeep Dental Clinic on Raiya Road, Rajkot, Gujarat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
